@@ -1,5 +1,5 @@
 <?php
-    $url = "https://osp-pozarnik.pl/join/" . ($join_id ?? 'no-id');
+    $url = "https://osp-pozarnik.pl/_/join/" . ($join_id ?? 'no-id');
 ?>
 
 

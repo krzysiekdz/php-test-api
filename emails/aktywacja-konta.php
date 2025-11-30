@@ -1,5 +1,5 @@
 <?php
-    $url = "https://osp-pozarnik.pl/activate/" . ($activate_id ?? 'no-id');
+    $url = "https://osp-pozarnik.pl/_/activate/" . ($activate_id ?? 'no-id');
 ?>
 
 <!DOCTYPE html>

@@ -1,5 +1,5 @@
 <?php
-    $url = "https://osp-pozarnik.pl/logowanie";
+    $url = "https://osp-pozarnik.pl";
 ?>
 
 
