@@ -1,0 +1,29 @@
+{% extends 'docs/base.html.twig' %}
+
+{% block title %} Wniosek o ekwiwalent {% endblock %}
+
+{% block stylesheets %}
+	{{ parent() }}
+	<style>
+	</style>
+{% endblock %}
+
+
+{% set path = 'docs/wniosek_akcja/' %}
+
+{% block body %}
+
+<div>
+
+{% include(path ~ 'top.html.twig') %}
+
+{% include(path ~ 'header.html.twig') %}
+
+{% include(path ~ 'table.html.twig') %}
+
+{% include(path ~ 'bottom.html.twig') %}
+
+</div>
+
+
+{% endblock %}

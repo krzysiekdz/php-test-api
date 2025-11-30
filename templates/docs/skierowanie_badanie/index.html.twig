@@ -1,0 +1,156 @@
+{% extends 'docs/base.html.twig' %}
+
+{% block title %} Skierowanie na badanie {% endblock %}
+
+{% block stylesheets %}
+	{{ parent() }}
+	 <style type="text/css">
+      
+      .s1 {
+        color: black;
+        font-family: "Times New Roman", serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 10pt;
+      }
+
+      .s2 {
+        color: black;
+        font-family: "Times New Roman", serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 7pt;
+      }
+
+      h1 {
+        color: black;
+        font-family: "Times New Roman", serif;
+        font-style: normal;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 13pt;
+      }
+
+      .p,
+      p {
+        color: black;
+        font-family: "Times New Roman", serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 11pt;
+        margin: 0pt;
+      }
+
+      h2 {
+        color: black;
+        font-family: "Times New Roman", serif;
+        font-style: normal;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 11pt;
+      }
+
+      .s5 {
+        color: black;
+        font-family: Calibri, sans-serif;
+        font-style: normal;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 11pt;
+      }
+
+      .h3 {
+        color: black;
+        font-family: "Times New Roman", serif;
+        font-style: normal;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 7pt;
+        vertical-align: 4pt;
+      }
+
+      .s6 {
+        color: black;
+        font-family: "Times New Roman", serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 8pt;
+      }
+
+      .s7 {
+        color: black;
+        font-family: "Times New Roman", serif;
+        font-style: italic;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 6.5pt;
+        vertical-align: 3pt;
+      }
+
+      .s8 {
+        color: black;
+        font-family: "Times New Roman", serif;
+        font-style: italic;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 10pt;
+      }
+
+      .s9 {
+        color: black;
+        font-family: "Times New Roman", serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 10pt;
+      }
+
+      .s10 {
+        color: black;
+        font-family: "Times New Roman", serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 10pt;
+      }
+
+      .s11 {
+        color: black;
+        font-family: "Times New Roman", serif;
+        font-style: normal;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 10pt;
+      }
+
+      table,
+      tbody {
+        vertical-align: top;
+        overflow: visible;
+      }
+    </style>
+{% endblock %}
+
+
+{% set path = 'docs/skierowanie_badanie/' %}
+
+{% block body %}
+
+<div>
+
+{% include(path ~ 'header.html.twig') %}
+
+{% include(path ~ 'body.html.twig') %}
+
+{% include(path ~ 'body2.html.twig') %}
+
+{% include(path ~ 'footer.html.twig') %}
+
+</div>
+
+
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Kod kreskowy OSP{% endblock %}
+
+{% block stylesheets %}
+    <style>
+     *{ font-family: DejaVu Sans !important; color: black; }
+    body { font-family: DejaVu Sans, sans-serif; font: 16px sans-serif; }
+
+    table {
+        width: 100%;
+    }
+    td {
+        padding: 4px;
+    }
+    </style>
+{% endblock %}
+
+{% block body %}
+
+<table>
+<tbody>
+{% for row in data %}
+    <tr>
+        {% for d in row %}
+        <td>
+            
+            {# <div>{{d['jednostka']}}</div> #}
+            <div style="font-size:{{c['nr_inwent_size']}}pt;" >{{d['nr_inwent']}}</div>
+            <div style="margin-bottom: 2px;" >{{d['html_barcode'] | raw}}</div>
+            <div style="line-height:0.8; display:inline-block; width:{{c['w']}}px; overflow: hidden; font-size:{{c['nazwa_size']}}pt;" > 
+                {{d['barcode']}} {{d['nazwa']}} </div>
+            
+        </td>
+        {% endfor %}
+    </tr>
+{% endfor %}
+<tbody>
+</table>
+
+{% endblock %}

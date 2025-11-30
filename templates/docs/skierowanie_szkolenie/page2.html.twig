@@ -1,0 +1,35 @@
+  
+    <h4 style="padding-top: 12pt;text-align: center;text-transform:uppercase;">
+    {{ c.getOswiadczenieTitle() }}
+    </h4>
+
+    <p style="padding-top: 12pt;text-align: justify;">
+    {{ c.oswiadczenie }}
+    </p>
+
+    <h4 style="padding-top: 24pt;padding-bottom:0pt;text-align: center;text-transform:uppercase;">
+    {{c.getKlauzulaTitle()}}
+    </h4>
+
+    <ol id="l2">
+      {% for section in c.getSectionsBy('klauzula')  %}
+      <li>
+        <p class="s6" style="padding-left: 0pt;text-align: left;">
+          {{ section.getContent() }}
+        </p>
+      </li>
+      {% endfor %}
+    </ol>
+
+
+    <p class="s12" style="padding-left: 0pt;margin-top:32pt;text-indent: 0pt;line-height: 10pt;text-align: justify;">
+      <span>.............................................</span>
+      <span style="display:inline-block; width:160pt;" ></span>
+      <span>.............................................</span>
+    </p>
+    <p class="s13" style="padding-left: 0pt;text-indent: 0pt;line-height: 7pt;text-align: left;">
+      <span style="font-size:8pt;" >(miejscowość, data)</span> 
+      <span style="display:inline-block; width:218pt;" ></span>
+      <span style="font-size:8pt;" >(podpis składającego oświadczenie)</span>
+    </p>
+  

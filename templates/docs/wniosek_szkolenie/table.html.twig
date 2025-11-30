@@ -1,0 +1,81 @@
+<table cellspacing="0" cellpadding="0" style="width:472.25pt; margin-left:14.25pt; border:0.75pt solid #000000; border-collapse:collapse">
+    <tr>
+        <td style="border-right-style:solid; border-right-width:0.75pt; border-bottom-style:solid; border-bottom-width:0.75pt; padding-right:3.12pt; padding-left:3.12pt; vertical-align:middle">
+            <p style="margin-top:0pt; margin-bottom:0pt; text-align:center; font-size:10pt">
+                Lp.
+            </p>
+        </td>
+        <td style="width:120.9pt; border-right-style:solid; border-right-width:0.75pt; border-left-style:solid; border-left-width:0.75pt; border-bottom-style:solid; border-bottom-width:0.75pt; padding-right:3.12pt; padding-left:3.12pt; vertical-align:middle">
+            <p style="margin-top:0pt; margin-bottom:0pt; text-align:center; font-size:10pt">
+                Imię i nazwisko
+            </p>
+        </td>
+        <td style="width:99.3pt; border-right-style:solid; border-right-width:0.75pt; border-left-style:solid; border-left-width:0.75pt; border-bottom-style:solid; border-bottom-width:0.75pt; padding-right:3.12pt; padding-left:3.12pt; vertical-align:middle">
+            <p style="margin-top:0pt; margin-bottom:0pt; text-align:center; font-size:10pt">
+                Pesel
+            </p>
+        </td>
+        <td style="width:63.85pt; border-right-style:solid; border-right-width:0.75pt; border-left-style:solid; border-left-width:0.75pt; border-bottom-style:solid; border-bottom-width:0.75pt; padding-right:3.12pt; padding-left:3.12pt; vertical-align:middle">
+            <p style="margin-top:0pt; margin-bottom:0pt; text-align:center; font-size:10pt">
+                Adres zamieszkania
+            </p>
+        </td>
+        <td style="width:93.8pt; border-right-style:solid; border-right-width:0.75pt; border-left-style:solid; border-left-width:0.75pt; border-bottom-style:solid; border-bottom-width:0.75pt; padding-right:3.12pt; padding-left:3.12pt; vertical-align:middle">
+            <p style="margin-top:0pt; margin-bottom:0pt; text-align:center; font-size:10pt">
+                Czas udziału w działaniu
+            </p>
+            <p style="margin-top:0pt; margin-bottom:0pt; text-align:center; font-size:10pt">
+                ratowniczym lub szkoleniu
+            </p>
+            <p style="margin-top:0pt; margin-bottom:0pt; text-align:center; font-size:10pt">
+                (od-do/ilość godzin)
+            </p>
+        </td>
+        <td style="width:38pt; border-left-style:solid; border-left-width:0.75pt; border-bottom-style:solid; border-bottom-width:0.75pt; padding-right:3.12pt; padding-left:3.12pt; vertical-align:middle">
+            <p style="margin-top:0pt; margin-bottom:0pt; text-align:center; font-size:10pt">
+                Podpis
+            </p>
+            <p style="margin-top:0pt; margin-bottom:0pt; text-align:center; font-size:10pt">
+                &#xa0;
+            </p>
+        </td>
+    </tr>
+    {% for ws in d.strazacy %}
+
+    <tr>
+        <td style="border-top-style:solid; border-top-width:0.75pt; border-right-style:solid; border-right-width:0.75pt; border-bottom-style:solid; border-bottom-width:0.75pt; padding-right:3.12pt; padding-left:3.12pt; vertical-align:middle">
+            <p style="margin-top:0pt; margin-bottom:0pt; text-align:center; font-size:14pt">
+                {{ loop.index }}.
+            </p>
+        </td>
+        <td style="width:120.9pt; border-style:solid; border-width:0.75pt; padding-right:3.12pt; padding-left:3.12pt; vertical-align:middle">
+            <p style="margin-top:0pt; margin-bottom:0pt; font-size:12pt">
+                {{ ws.strazak.imie}}  {{ ws.strazak.nazwisko}}
+            </p>
+        </td>
+        <td style="width:99.3pt; border-style:solid; border-width:0.75pt; padding-right:3.12pt; padding-left:3.12pt; vertical-align:middle">
+            <p style="margin-top:0pt; margin-bottom:0pt; font-size:12pt">
+                {{ ws.strazak.pesel}}
+            </p>
+            <p style="margin-top:0pt; margin-bottom:0pt; font-size:12pt">
+            </p>
+        </td>
+        <td style="width:63.85pt; border-style:solid; border-width:0.75pt; padding-right:3.12pt; padding-left:3.12pt; vertical-align:middle">
+            <p style="margin-top:0pt; margin-bottom:0pt; font-size:12pt">
+                {{ ws.strazak.miejscowosc }}, {{ ws.strazak.ulica }} {{ ws.strazak.getNrBudynku() }}
+            </p>
+        </td>
+        <td style="width:93.8pt; border-style:solid; border-width:0.75pt; padding-right:3.12pt; padding-left:3.12pt; vertical-align:middle">
+            <p style="margin-top:0pt; margin-bottom:0pt; text-align:center; font-size:12pt">
+                 {{ ws.getDateStart()|date('d.m.Y H:i') }} - {{ ws.getDateEnd()|date('d.m.Y H:i') }}
+            </p>
+        </td>
+        <td style="width:38pt; border-top-style:solid; border-top-width:0.75pt; border-left-style:solid; border-left-width:0.75pt; border-bottom-style:solid; border-bottom-width:0.75pt; padding-right:3.12pt; padding-left:3.12pt; vertical-align:top">
+            <p style="margin-top:0pt; margin-bottom:0pt; font-size:12pt">
+                &#xa0;
+            </p>
+        </td>
+    </tr>
+    {% endfor %}
+    
+</table>

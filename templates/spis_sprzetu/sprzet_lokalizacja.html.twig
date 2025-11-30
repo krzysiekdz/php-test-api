@@ -1,0 +1,46 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Spis sprzętu w lokalizacji OSP{% endblock %}
+
+{% block stylesheets %}
+    <style>
+     *{ font-family: DejaVu Sans !important; color: black; }
+    body { font-family: DejaVu Sans, sans-serif; font: 16px sans-serif; }
+    table, th, td, tr {
+        border: 1px solid black;
+        border-collapse: collapse;
+    }
+    table {
+        width: 100%;
+    }
+    td {
+        padding: 4px;
+    }
+    </style>
+{% endblock %}
+
+{% block body %}
+
+<h2>{{c['lokalizacja']}}</h2>
+
+<table>
+<tbody>
+<tr>
+    <th>Nazwa</th>
+    <th>Numer inwentarzowy</th>
+</tr>
+
+{% for d in data %}
+    <tr>
+        <td>
+            <div>{{d['nazwa']}}</div>
+        </td>
+        <td>
+            <div>{{d['nr_inwent']}}</div>
+        </td>
+    </tr>
+{% endfor %}
+<tbody>
+</table>
+
+{% endblock %}

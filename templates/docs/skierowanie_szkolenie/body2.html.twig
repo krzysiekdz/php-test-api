@@ -1,0 +1,60 @@
+
+<div  style="margin-top: 8pt; border:0.5pt solid #000000;display:block; width:512pt; margin-left: 12pt; padding-bottom: 10pt;">
+  <div class="s11" style="padding-left: 0pt;text-indent: 0pt;text-align: left; margin-top: 2pt; margin-bottom: -10pt;">
+  {{c.getKierowanyTitle()}} 
+  </div>
+  <ul id="l1">
+    {% for section in c.getSectionsBy('kierowany')  %}
+    <li data-list-text="">
+      <p class="s6" style="padding-left: 0pt;line-height: 12pt;text-align: left;">
+        {{ section.getContent() }}
+      </p>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+
+
+
+<table class="table-last" style="margin-top: 0pt; border-collapse:collapse;margin-left:12pt; width:513pt;" cellspacing="0">
+  <tr style="height:69pt">
+    <td style="width:128pt;">
+      <p style="text-indent: 0pt;text-align: left; padding: 8pt; height: 40pt;">
+        <br />
+      </p>
+    </td>
+    <td style="width:198pt;">
+      <p style="text-indent: 0pt;text-align: left;">
+        <br />
+      </p>
+    </td>
+    <td style="width:184pt; ">
+      <p style="text-indent: 0pt;text-align: left;">
+        <br />
+      </p>
+    </td>
+  </tr>
+  <tr style="height:36pt">
+    <td style="width:128pt; ">
+      <p style="padding-top: 2pt;text-indent: 0pt;text-align: left;">
+        <br />
+      </p>
+      <p class="s10" style="padding-left: 5pt;text-indent: 0pt;text-align: left;">miejscowość, data</p>
+    </td>
+    <td style="width:198pt; ">
+      <p class="s10" style="padding-top: 2pt;text-indent: 0pt;text-align: center;">Pieczęć Burmistrza/Wójta</p>
+      <p class="s10" style="text-indent: 0pt;text-align: center;">lub pracownika zajmującego się ochroną przeciwpożarową</p>
+    </td>
+    <td style="width:184pt; ">
+      <p style="padding-top: 2pt;text-indent: 0pt;text-align: left;">
+        <br />
+      </p>
+      <p class="s10" style="padding-left: 8pt;text-indent: 0pt;text-align: left;">Pieczęć Prezesa/Naczelnika OSP</p>
+    </td>
+  </tr>
+</table>
+
+
+
+
+    

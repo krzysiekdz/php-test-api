@@ -1,0 +1,199 @@
+
+<h1 style="padding-left: 31pt;text-indent: 0pt;text-align: center;">
+    {{c.title}}
+</h1>
+<h2 style="padding-left: 30pt;text-indent: 0pt;text-align: center;">
+    na <br>
+    {{d.type.nazwa}}
+</h2>
+<h3 style="padding-top: 3pt;padding-left: 30pt;text-indent: 0pt;text-align: center; font-weight: normal;">
+    organizowane przez 
+    {%  if(d.getPodmiotOrganizator())%}
+        {{d.getPodmiotOrganizator().spec1}}
+    {% else %}
+        {{d.getOrganizatorTitle()}} 
+    {% endif %}
+</h3>
+<p class="s4" style="padding-top: 8pt;padding-left: 30pt;text-indent: 0pt;line-height: 13pt;text-align: center;">
+    {%  if(d.getPodmiotOrganizator())%}
+        {{d.getPodmiotOrganizator().getAddressAsString()}}
+    {% else %}
+        {{d.adres}}
+    {% endif %}
+</p>
+<h2 style="margin-top: 1pt; padding-top: 3pt;padding-left: 31pt;text-indent: 0pt;text-align: center;">
+w terminie: {{d.getDateStart() | date('d-m-Y') }} 
+ {% if(d.getDateEnd())%} - {{d.getDateEnd() | date('d-m-Y') }} r. {% endif %}
+</h2>
+<p style="padding-top: 1pt;text-indent: 0pt;text-align: left;">
+    <br />
+</p>
+<p class="s5" style="padding-left: 30pt;text-indent: 0pt;text-align: center; margin-bottom: 12pt;">
+    {{c.getTableTitle()}} 
+</p>
+
+<table style="border-collapse:collapse;margin-left:11.525pt" cellspacing="0">
+    <tr style="height:17pt">
+    <td style="width:23pt;">
+        <p class="s6" style="padding-top: 2pt;text-indent: 0pt;text-align: center;">1.</p>
+    </td>
+    <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">
+        Imię (imiona) i nazwisko</p>
+    </td>
+    <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">
+        {{d.strazak.imie}} {{d.strazak.getDrugieImie()}}  {{d.strazak.nazwisko}}
+        </p>
+    </td>
+    </tr>
+    <tr style="height:17pt">
+    <td style="width:23pt; ">
+        <p class="s7" style="padding-top: 2pt;text-indent: 0pt;text-align: center;">2.</p>
+    </td>
+    <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">
+        Data i miejsce urodzenia</p>
+    </td>
+    <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">
+        {{d.strazak.getDataUrodzenia() | date('d-m-Y')}} r. {{d.strazak.getMiejsceUrodzenia()}}
+        </p>
+    </td>
+    </tr>
+    <tr style="height:17pt">
+    <td style="width:23pt; ">
+        <p class="s7" style="padding-top: 2pt;text-indent: 0pt;text-align: center;">3.</p>
+    </td>
+    <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">Numer PESEL</p>
+    </td>
+      <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left; letter-spacing: 1.5pt;">
+        {{d.strazak.pesel}}
+        </p>
+    </td>
+    </tr>
+    <tr style="height:17pt">
+    <td style="width:23pt; ">
+        <p class="s7" style="padding-top: 2pt;text-indent: 0pt;text-align: center;">4.</p>
+    </td>
+    <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">Imię ojca</p>
+    </td>
+    <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">
+        {{d.strazak.getImieOjca()}} 
+        </p>
+    </td>
+    </tr>
+    <tr style="height:17pt">
+    <td style="width:23pt; ">
+        <p class="s7" style="padding-top: 2pt;text-indent: 0pt;text-align: center;">5.</p>
+    </td>
+    <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">Jednostka ochrony p. poż.</p>
+    </td>
+    <td style="width:318pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">
+        {{jednostka.getShortName()}}
+        </p>
+    </td>
+    </tr>
+    <tr style="height:17pt">
+        <td style="width:23pt; ">
+            <p class="s7" style="padding-top: 2pt;text-indent: 0pt;text-align: center;">6.</p>
+        </td>
+        <td style="width:170pt; ">
+            <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">
+            Powiat 
+            </p>
+        </td>
+        <td style="width:318pt; ">
+            <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">
+            {{jednostka.getPowiat()}}
+            </p>
+        </td>
+    </tr>
+    <tr style="height:17pt">
+        <td style="width:23pt; ">
+            <p class="s7" style="padding-top: 2pt;text-indent: 0pt;text-align: center;">7.</p>
+        </td>
+        <td style="width:170pt; ">
+            <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">
+            Gmina 
+            </p>
+        </td>
+        <td style="width:318pt; ">
+            <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">
+            {{jednostka.getGmina()}}
+            </p>
+        </td>
+    </tr>
+    <tr style="height:17pt">
+    <td style="width:23pt; ">
+        <p class="s7" style="padding-top: 2pt;text-indent: 0pt;text-align: center;">8.</p>
+    </td>
+    <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">
+        Adres zamieszkania 
+        </p>
+    </td>
+   <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">
+        {{d.strazak.getKodPocztowy()}} {{d.strazak.poczta}}, {{d.strazak.miejscowosc}} {{d.strazak.ulica}} {{d.strazak.getNrBudynku()}} 
+        </p>
+    </td>
+    </tr>
+    <tr style="height:17pt">
+    <td style="width:23pt; ">
+        <p class="s7" style="padding-top: 2pt;text-indent: 0pt;text-align: center;">9.</p>
+    </td>
+    <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">
+        Adres e-mail</p>
+    </td>
+    <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">
+        {{d.strazak.email}}
+        </p>
+    </td>
+    </tr>
+    <tr style="height:17pt">
+    <td style="width:23pt; ">
+        <p class="s7" style="padding-top: 2pt;text-indent: 0pt;text-align: center;">10.</p>
+    </td>
+    <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left;">Numer telefonu</p>
+    </td>
+    <td style="width:170pt; ">
+        <p class="s7" style="padding-top: 2pt;padding-left: 5pt;text-indent: 0pt;text-align: left; letter-spacing: 1.5pt;">
+        {{d.strazak.getNrTel()}}
+        </p>
+    </td>
+    </tr>
+</table>
+
+<table  style="border-collapse:collapse;margin-left:11.525pt; margin-top: 0pt;" cellspacing="0">
+    <tr >
+    <td style="width:229pt; ">
+        <p style="text-indent: 0pt;text-align: left; height:24pt; padding: 8pt; padding-top:20pt;">
+        {% if not c.getIsHiddenDate() %} {{jednostka.miejscowosc}} , dnia {{ "now" | date('d-m-Y') }} r. {% endif %}
+        </p>
+    </td>
+    <td style="width:283pt; ">
+        <p style="text-indent: 0pt;text-align: left;">
+        <br />
+        </p>
+    </td>
+    </tr>
+    <tr style="height:13pt">
+    <td style="width:229pt; ">
+        <p class="s10" style="padding-left: 5pt;text-indent: 0pt;line-height: 10pt;text-align: left;">miejscowość, data</p>
+    </td>
+    <td style="width:283pt; ">
+        <p class="s10" style="padding-left: 54pt;text-indent: 0pt;line-height: 10pt;text-align: left;">czytelny podpis kierowanego na szkolenie</p>
+    </td>
+    </tr>
+</table>
+

@@ -1,0 +1,256 @@
+{% extends 'docs/base.html.twig' %}
+
+{% block title %} Szkolenie - oświadczenie {% endblock %}
+
+{% block stylesheets %}
+	{{ parent() }}
+	<style>
+    body {
+        margin-top: 24pt;
+        margin-bottom: 0pt;
+        margin-left: 32pt;
+        margin-right: 32pt;
+        padding: 0;
+        text-indent: 0;
+      }
+
+     * {
+        margin-top: 0pt;
+        margin-bottom: 0pt;
+        margin-left: 0pt;
+        margin-right: 0pt;
+        padding: 0;
+        text-indent: 0;
+      }
+    
+    .s1 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 8pt;
+      }
+
+      .s2 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: italic;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 5pt;
+      }
+
+      .s3 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: italic;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 7pt;
+      }
+
+      h1 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 14pt;
+        margin-bottom: -6pt;
+      }
+
+      h2 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 12pt;
+        margin-bottom: -6pt;
+      }
+
+      h3 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 11pt;
+        margin-bottom: -6pt;
+      }
+
+      .s4 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 11pt;
+      }
+
+      .s5 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: bold;
+        text-decoration: underline;
+        font-size: 12pt;
+      }
+
+      .s6 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 10pt;
+      }
+
+      .s7 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 11pt;
+      }
+
+      .s8 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 11pt;
+      }
+
+      .s9 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 8pt;
+      }
+
+      .s10 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 9pt;
+      }
+
+      .s11 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 10pt;
+      }
+
+      h4 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 10pt;
+      }
+
+      p {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 10pt;
+        margin: 0pt;
+      }
+
+      .a,
+      a {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 10pt;
+      }
+
+      .s12 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 9pt;
+      }
+
+      .s13 {
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: italic;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 6pt;
+      }
+
+     #l1 > li {
+        margin-bottom: -8pt;
+     }
+
+      #l2 {
+        margin-left: -20pt;
+        counter-reset: d1 1;
+        list-style-type: none;
+      }
+
+      #l2>li {
+        padding-left: -10pt;
+      }
+
+      #l2>li>*:first-child:before {
+        counter-increment: d1;
+        content: counter(d1, decimal)". ";
+        color: black;
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-weight: normal;
+        text-decoration: none;
+        font-size: 11pt;
+      }
+
+      #l2>li:first-child>*:first-child:before {
+        counter-increment: d1 0;
+      }
+
+      table,
+      tbody {
+        vertical-align: top;
+        overflow: visible;
+      }
+
+      table td {
+        border: 0.5pt solid #000000;
+      }
+
+    </style>
+{% endblock %}
+
+
+{% set path = 'docs/szkolenie_oswiadczenie/' %}
+
+{% block body %}
+
+<div>
+
+{% include(path ~ 'page.html.twig') %}
+
+</div>
+
+
+{% endblock %}

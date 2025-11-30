@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <title>{% block title %}Dokument{% endblock %}</title>
+        {% block stylesheets %}
+		<style>
+			* { 
+				font-family: DejaVu Sans !important;
+				font-size: 10pt;
+			}
+
+			.mt-0 { margin-top: 0pt; }
+			.mt-1 { margin-top: 10pt; }
+			.mt-2 { margin-top: 20pt; }
+			.mb-0 { margin-bottom: 0pt; }
+			.mb-1 { margin-bottom: 10pt; }
+			.mb-2 { margin-bottom: 20pt; }
+			.ml-0 { margin-left: 0pt; }
+			.ml-1 { margin-left: 10pt; }
+			.ml-2 { margin-left: 20pt; }
+			.mr-0 { margin-right: 0pt; }
+			.mr-1 { margin-right: 10pt; }
+			.mr-2 { margin-right: 20pt; }
+			.text-center { text-align: center; }
+			.text-justify { text-align: justify; }
+			.text-right { text-align: right; }
+			.font-bold { font-weight: bold; }
+			.font-normal { font-weight: normal; }
+			.text-underline { text-decoration: underline; }
+			.font-italic { font-style: italic; }
+			.text-uppercase { text-transform: uppercase; }
+			.text-lowercase { text-transform: lowercase; }
+			.text-capitalize { text-transform: capitalize; }
+
+			.text-8 { font-size: 8pt; }
+			.text-10 { font-size: 10pt; }
+			.text-12 { font-size: 12pt; }
+			.text-14 { font-size: 14pt; }
+			.text-16 { font-size: 16pt; }
+
+			.text-xs { font-size: 6pt; }
+			.text-sm { font-size: 8pt; }
+			.text-normal { font-size: 10pt; }
+			.text-lg { font-size: 14pt; }
+			.text-xl { font-size: 18pt; }
+			.text-xxl { font-size: 22pt; }
+			.page-break-avoid { page-break-after:avoid; }
+
+			.page {
+				width: 210mm;
+				height: 297mm;
+				padding: 20mm;
+				margin: 10mm auto;
+			}
+		</style>
+        {% endblock %}
+    </head>
+    <body>
+        {% block body %}{% endblock %}
+    </body>
+</html>

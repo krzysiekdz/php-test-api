@@ -1,0 +1,26 @@
+<h1 class="mt-2 mb-0 text-center text-xl page-break-avoid font-normal">
+    WNIOSEK
+</h1>
+<p style="margin-top:0pt; margin-bottom:0pt; text-align:center">
+    <strong>o wypłatę równoważnika pieniężnego za udział w działaniu ratowniczym</strong>
+</p>
+<p style="margin-top:0pt; margin-bottom:0pt; text-align:center">
+    <strong>&#xa0;</strong>
+</p>
+<ol type="1" style="margin:0pt; padding-left:0pt">
+    <li style="margin-left:32pt; text-align:justify; padding-left:4pt">
+        <strong> {{jednostka.fullName}}  </strong> na podstawie art. 15 ust. 1 i 2 
+        ustawy z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych (Dz. U. z 2022 r. poz. 559&#xa0;&#xa0;&#xa0; z późn. zm.) przedstawia listę członków, którzy wzięli udział w:         
+        <br><br>działaniu ratowniczym : <strong>
+            {% if d.type is not null %} {{d.type.nazwa}} {% else %} [BRAK RODZAJU WYJAZDU] {% endif %}
+            </strong>, 
+        w miejscowości <strong>{{d.miejscowosc}}</strong> 
+        na terenie Gminy Szczytno w dniu  {{ d.getDateTmStart() | date('d-m-Y') }}r.
+        od godz. {{d.getDateTmStart()|date('H:i')}}  do godz. {{d.getDateTmEnd()|date('H:i')}},  
+        o numerze ewidencyjnym zdarzenia {{d.getNrWyjazdu()}}.
+    </li>
+
+    <li class="mt-1" style="margin-left:32pt; text-align:justify; padding-left:4pt">
+        N/w członkowie OSP zapoznali się z art. 28 ust.1-5 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej i oświadczają, że za czas nieobecności w pracy nie otrzymali wynagrodzenia.
+    </li>
+</ol>

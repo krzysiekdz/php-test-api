@@ -1,0 +1,68 @@
+<p style="padding-top: 3pt;text-indent: 0pt;text-align: left;">
+      <br />
+    </p>
+    <p style="padding-left: 28pt;text-indent: 0pt;text-align: left;">
+    {% if(d.strazak.getIsMan() is null or d.strazak.getIsMan()) %} Pana {% else %} Panią {% endif %} 
+    <b>{{d.strazak.imie}} {{d.strazak.nazwisko}} </b> ,
+    
+    {% if(d.strazak.getImieOjca()) %}
+        {% if(d.strazak.getIsMan() is null or d.strazak.getIsMan()) %} syn {% else %} córka {% endif %} 
+        <b>{{d.strazak.getImieOjca()}}a</b> ,
+    {% endif %}
+
+    <br>
+
+    {% if(d.strazak.getIsMan() is null or d.strazak.getIsMan()) %} urodzony {% else %} urodzona {% endif %}  dnia
+    <span class="s5">{{d.strazak.getDataUrodzenia()|date('d.m.Y')}} r.</span>
+    {% if(d.strazak.getMiejsceUrodzenia()) %} w miejscowości <b>{{d.strazak.getMiejsceUrodzenia()}}</b> {% endif %},
+
+    <br>
+    {% if(d.strazak.getIsMan() is null or d.strazak.getIsMan()) %} zamieszkały {% else %} zamieszkała {% endif %} 
+    w <b>{{d.strazak.getKodPocztowy()}} {{d.strazak.poczta}}, {{d.strazak.miejscowosc}} {{d.strazak.ulica}} {{d.strazak.getNrBudynku()}} </b>,
+
+    <br>
+    {% if(d.strazak.getIsMan() is null or d.strazak.getIsMan()) %} posiadający {% else %} posiadająca {% endif %} 
+    numer PESEL <b style="letter-spacing: 1.5;" >{{d.strazak.pesel}}</b>
+
+    
+    </p>
+    <p style="padding-top: 10pt;text-indent: 0pt;text-align: left;">
+      <br />
+    </p>
+    <p style="padding-left: 28pt;text-indent: 0pt;line-height: 127%;text-align: justify;">
+    na okresowe badania lekarskie, których celem jest stwierdzenie zdolności osoby do bezpośredniego udziału 
+    w działaniach ratowniczych polegających na walce z pożarami, klęskami żywiołowymi oraz innymi miejscowymi 
+    zagrożeniami przy pomocy specjalistycznego sprzętu, w tym również sprzętu ochrony dróg oddechowych.</p>
+    <p style="padding-left: 28pt;text-indent: 35pt;line-height: 127%;text-align: justify;">
+    Dodatkowo celem okresowych badań lekarskich jest stwierdzenie zdolności osoby do udziału w szkoleniach ratowniczych, 
+    zawodach sportowych, zawodach sportowo-pożarniczych oraz ćwiczeniach ratowniczych.</p>
+    <p style="padding-top: 2pt;text-indent: 0pt;text-align: left;">
+      <br />
+    </p>
+    <p style="padding-left: 28pt;text-indent: 35pt;line-height: 127%;text-align: justify;">
+      {% if(d.strazak.getIsMan() is null or d.strazak.getIsMan()) %} Pan {% else %} Pani {% endif %} 
+       <b>{{d.strazak.imie}} {{d.strazak.nazwisko}} </b> 
+      jest członkiem <b>{{jednostka.fullname}}</b> w której pełni funkcję <b>ratownik – praca na wysokości</b>
+      i z powodu udziału w działaniach ratowniczych polegających na walce z pożarami, klęskami żywiołowymi oraz innymi 
+      miejscowymi zagrożeniami 
+      {% if(d.strazak.getIsMan() is null or d.strazak.getIsMan()) %} narażony {% else %} narażona {% endif %}
+      jest na czynniki szkodliwe i niebezpieczne dla zdrowia wynikające ze specyfiki tych działań.
+    </p>
+
+    
+
+    
+     <p style="padding-top: 64pt;padding-left: 28pt;text-indent: 0pt;text-align: left;">
+      {{jednostka.miejscowosc}} , dnia {{ "now" | date('d-m-Y') }} r.
+    </p>
+    <p style="text-indent: 0pt;text-align: left;">
+      <br />
+    </p>
+    <p style="padding-left: 272pt; text-indent: 0pt;text-align: center;">. . . . . . . . . . . . . . . . . . . . . . . . . . . . .</p>
+    <p class="s2" style="padding-left: 272pt;text-indent: 0pt;text-align: center;">(podpis i pieczęć Prezesa/Naczelnika OSP )*</p>
+    <p style="text-indent: 0pt;text-align: left;">
+      <br />
+    </p>
+    
+   
+    
